@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "X6W/5l+Cw4Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\c23jasa\\Downloads\\Library.Api-master\\Library.Api-master\\Library.Api\\Library.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\c23jasa\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.11\\microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
+    "C:\\Users\\c23jasa\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512",
+    "C:\\Users\\c23jasa\\.nuget\\packages\\scalar.aspnetcore\\2.20.0\\scalar.aspnetcore.2.20.0.nupkg.sha512"
+  ],
+  "logs": []
+}

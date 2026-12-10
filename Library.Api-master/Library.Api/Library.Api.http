@@ -1,0 +1,17 @@
+﻿@Library.Api_HostAddress = https://localhost:7199
+
+POST {{Library.Api_HostAddress}}/api/tournaments
+Content-Type: application/json
+
+{
+  "name": "Lol Turnaj 2 Semi",
+  "game": "LoL",
+  "date": "2026-12-23"
+}
+
+###
+
+@id=0
+DELETE {{Library.Api_HostAddress}}/api/tournaments/{{id}}
+
+###

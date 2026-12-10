@@ -1,0 +1,15 @@
+﻿using esportTournamentApi.Entities;
+
+namespace esportTournamentApi.Repositories
+
+{
+    public interface ITournamentRepository
+    {
+
+        Task<List<Tournament>> GetAllAsync();
+        Task<Tournament?> GetByIdAsync(int id);
+        Task<Tournament> CreateAsync(Tournament tournament);
+        Task<bool> UpdateAsync(int id, Tournament tournament);
+        Task<bool> DeleteAsync(int id);
+    }
+}

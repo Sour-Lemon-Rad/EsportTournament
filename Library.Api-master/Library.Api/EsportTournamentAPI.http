@@ -1,0 +1,17 @@
+@EsportTournamentAPIAddress = https://localhost:7199
+
+GET {{EsportTournamentAPIAddress}}/api/tournaments
+
+###
+
+@id=1
+GET {{EsportTournamentAPIAddress}}/api/tournaments/{{id}}
+
+###
+
+GET {{EsportTournamentAPIAddress}}/api/tournaments/999
+
+###
+w
+GET {{EsportTournamentAPIAddress}}/api/tournaments/0
+###
